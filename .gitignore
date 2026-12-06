@@ -1,0 +1,4 @@
+forge.local.toml
+.forge/screens/
+node_modules/
+test-results/

@@ -1,8 +1,9 @@
 # Forge's settings. Your coding agent keeps this file: ask it to change a setting or upgrade Forge.
-version = "v1.2.0"
+version = "v1.2.57"
 repo = "client"
 workers = "claude"
-test = "[ ! -f package.json ] || (npm ci && npm test)"
+test = "npm ci && npx playwright install --with-deps chromium && npm test"
+fast_test = "npm ci && npx playwright install --with-deps chromium && npm test"
 checks = ["tests", "forge-pr-check"]
 interfaces = ["**/routes/**", "**/*.controller.*", "**/migrations/**", "**/schema.*", "**/*.schema.*", "**/cli.*"]
 
